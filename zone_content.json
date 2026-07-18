@@ -1,0 +1,17 @@
+{
+  "movies": [
+    {
+      "id": "5f879264b171",
+      "name": "Selam2",
+      "description": "asfafafa",
+      "category": "Dram",
+      "language": "Türkçe Dublaj",
+      "imdb_score": 7.0,
+      "cover_path": "zone_covers\\5f879264b1.png",
+      "trailer_url": "https://www.youtube.com/watch?v=ig8uqTUKDzo",
+      "type": "Film",
+      "video_path": "C:/Users/ademe/OneDrive/Belgeler/Bandicam/bandicam 2026-07-17 23-41-29-712.mp4"
+    }
+  ],
+  "series": []
+}
